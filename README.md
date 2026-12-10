@@ -111,7 +111,7 @@ This is an academic proof of concept, not a production-ready clinical system. Us
 - **University:** Savitribai Phule Pune University (SPPU)
 - **Project type:** Final-year engineering project
 - **Domain:** Blockchain, Healthcare and Information Security
-- **Contributor:** Gaurav Vinod Navle
+- **Contributor:** Gaurav Nawale
 
 ## Acknowledgements
 
