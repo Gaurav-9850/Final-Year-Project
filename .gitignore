@@ -1,0 +1,28 @@
+# Java compiled files
+*.class
+
+# Build directories
+target/
+build/
+bin/
+out/
+
+# Eclipse temporary files
+.metadata/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Sensitive configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Operating system files
+.DS_Store
+Thumbs.db
